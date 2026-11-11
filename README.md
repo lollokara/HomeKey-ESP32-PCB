@@ -22,7 +22,7 @@ The board packs an **ESP32-C3** and an **NFC reader front-end with an on-board c
 
 - **All-in-one PCB** — ESP32-C3 + NFC front-end + coaxial antenna on a single board
 - **Fits a European 503 plug slot** — designed for standard flush-mount wall boxes
-- **Integrated coaxial NFC antenna** — tuned on-board antenna, no external coil needed
+- **External coaxial NFC antenna** — tuned for off-board antenna
 - **Runs the original HomeKey-ESP32 firmware** — full Apple HomeKey / HomeKit compatibility
 - **Fully open hardware** — designed in **KiCad**, with schematics, layout, Gerbers and a 3D model included
 
